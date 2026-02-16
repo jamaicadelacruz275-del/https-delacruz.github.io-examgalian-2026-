@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GALIAN 2026</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+}
+
+nav {
+    position: relative;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(24px, 8vw, 36px);
+    font-weight: bold;
+    letter-spacing: 4px;
+    overflow: hidden;
+}
+
+nav::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("1771214576903.jpg") no-repeat center center;
+    background-size: cover;
+    filter: blur(6px) brightness(40%);
+    z-index: -1;
+}
+
+.gallery {
+    min-height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    background: url("1771214562396.jpg") no-repeat center center;
+    background-size: cover;
+    padding: 60px 20px;
+    position: relative;
+}
+
+.gallery::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(0,0,0,0.7));
+    z-index: 0;
+}
+
+.image-box {
+    width: 300px;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.caption {
+    display: none;
+    margin-top: 10px;
+    font-size: 14px;
+    font-style: italic;
+    background: rgba(255,255,255,0.9);
+    color: #111;
+    padding: 12px;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+p {
+    text-align: justify;
+    font-size: 18px;
+    line-height: 1.7;
+    padding: 40px 10%;
+    background: #111;
+    margin: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>GALIAN 2026</nav>
+
+<div class="container">
+    <div class="gallery">
+        <div class="image-box" onclick="showCaption('cap1')">
+            <img src="IMG_20260215_112547_876.jpg" alt="Dance Performance">
+            <div class="caption" id="cap1">
+                This performance captures the energy and passion of students as they move 
+                in perfect synchronization on stage. Their confident gestures, expressive 
+                movements, and flawless coordination reflect months of rigorous practice. 
+                The dynamic choreography, combined with colorful lighting and immersive music, 
+                kept the audience captivated throughout. The applause and excitement from the 
+                crowd made this one of the most unforgettable highlights of GALIAN 2026.
+            </div>
+        </div>
+
+        <div class="image-box" onclick="showCaption('cap2')">
+            <img src="1771125539772.jpg" alt="School Performance">
+            <div class="caption" id="cap2">
+                This stage presentation showcases unity, discipline, and artistic creativity. 
+                Each student contributed their unique talents, from acting to musical performance, 
+                creating a powerful and cohesive presentation. The vibrant lighting, enthusiastic 
+                audience reactions, and seamless execution made the performance both inspiring 
+                and memorable. It truly demonstrated the collaborative spirit celebrated at GALIAN 2026.
+            </div>
+        </div>
+
+        <div class="image-box" onclick="showCaption('cap3')">
+            <img src="1771125667469.jpg" alt="MoBot Invention">
+            <div class="caption" id="cap3">
+                The Mobile Robot (MoBot) invention highlights the brilliance and innovation 
+                of students in technology. This project demonstrates programming skills, 
+                logical thinking, and technical expertise. The students carefully designed, 
+                built, and tested their robot to perform specific tasks efficiently. Their 
+                creativity and problem-solving abilities reflect the dedication and hard work 
+                that GALIAN 2026 celebrates in both academic and technological excellence.
+            </div>
+        </div>
+    </div>
+
+    <p>
+        GALIAN 2026 is a remarkable celebration of talent, innovation, and youthful ambition. 
+        It brings together artistic expression and technological brilliance in one inspiring event.
+    </p>
+</div>
+
+<footer>
+    Credits: Core Gateway College Inc. &copy; 2026
+</footer>
+
+<script>
+function showCaption(id) {
+    // Always show the caption without hiding others
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>
